@@ -1,16 +1,22 @@
-## Hi there 👋
+# Olá, eu sou o Higo 👋
 
-<!--
-**HigoBodas/HigoBodas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Engenheiro de software** em São Geraldo do Araguaia, Pará, Brasil.
+Desenho e desenvolvo soluções sob medida com **agentes de IA** para pequenos negócios: sistemas de gestão, automações e sites.
 
-Here are some ideas to get you started:
+*Software engineer from the Brazilian Amazon. I design and build custom solutions with AI agents for small businesses.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## O que eu faço
+- Sistemas de gestão e automação para escritórios e comércios
+- Agentes de IA que trabalham por mensagem (Telegram)
+- Sites e páginas de venda
+- Vídeo e conteúdo com IA
+
+## Formação
+- Bacharel em Ciência da Computação, UNIRG (Gurupi-TO), 2016
+- Suporte e desenvolvimento em TI desde 2011
+
+## Ferramentas
+Claude Code · JavaScript · Supabase · Cloudflare · WordPress · DaVinci Resolve
+
+## Contato
+Instagram: [@higobodas](https://instagram.com/higobodas)
