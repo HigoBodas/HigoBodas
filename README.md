@@ -1,22 +1,25 @@
 # Olá, eu sou o Higo 👋
 
-**Engenheiro de software** em São Geraldo do Araguaia, Pará, Brasil.
-Desenho e desenvolvo soluções sob medida com **agentes de IA** para pequenos negócios: sistemas de gestão, automações e sites.
+**Engenheiro de software.** Crio soluções sob medida com agentes de IA para pequenos negócios.
 
-*Software engineer from the Brazilian Amazon. I design and build custom solutions with AI agents for small businesses.*
+*Software engineer from the Brazilian Amazon. I build custom AI solutions for small businesses.*
 
 ## O que eu faço
-- Sistemas de gestão e automação para escritórios e comércios
-- Agentes de IA que trabalham por mensagem (Telegram)
-- Sites e páginas de venda
-- Vídeo e conteúdo com IA
+- Soluções com IA
+- Sistemas de gestão
+- Automações
+- Sites
 
-## Formação
-- Bacharel em Ciência da Computação, UNIRG (Gurupi-TO), 2016
-- Suporte e desenvolvimento em TI desde 2011
+## Projetos em destaque
+- **Power Cut**: cortes automáticos de vídeo no DaVinci Resolve, com análise visual dos clipes. Código aberto (MIT) em breve.
 
 ## Ferramentas
-Claude Code · JavaScript · Supabase · Cloudflare · WordPress · DaVinci Resolve
+Claude Code · JavaScript · Python · Supabase · Cloudflare · DaVinci Resolve
+
+## Formação
+- Bacharel em Ciência da Computação, UNIRG, 2016
+- TI desde 2011
 
 ## Contato
-Instagram: [@higobodas](https://instagram.com/higobodas)
+- Instagram: [@higobodas](https://instagram.com/higobodas)
+- Loja: [take7pa.com/shop](https://take7pa.com/shop)
